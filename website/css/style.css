@@ -1,0 +1,232 @@
+body{
+    background-color:#FFF2EB;
+    
+}
+#about #h2-about{
+    color: #540863;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+
+}
+#about #p-about{
+    color:#9d608a;
+    font-family: 'Times New Roman', Times, serif;
+     font-family: cursive;
+
+}
+#services #services-h2{
+    color: #540863;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
+.bg-card{
+    background-color:#971e1e;
+}
+#service .card-title{
+    color: #540863;
+}
+.text-title-color{
+    color: #540863;
+   
+    font-family: cursive;
+}
+.btn-style{
+    background-color: #540863 ; /* اختر اللون الذي يناسبك للخلفية */
+    border-color: #E5BEB5 ;     /* تغيير لون حدود الزر */
+    color: #E49BA6 ; 
+    transition: 0.3s;
+}
+.btn-style:hover{
+    background-color: #E49BA6!important; /* لون مختلف عند الهوفر */
+    color: #540863
+}
+
+#reviews #reviews-h2{
+    color: #540863;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
+#gallery #gallery-h2{
+    color: #540863;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
+#events #events-h2{
+     color: #540863;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
+#contact #contact-h2{
+     color: #540863;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
+.gallery-img {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.gallery-img:hover {
+  transform: scale(1.05);
+}
+
+.gallery-img {
+  width: 100%;
+  aspect-ratio: 1 / 1;   /* مربع */
+  object-fit: cover;
+}
+.event-card {
+  background-color: #111;
+  border-radius: 12px;
+}
+
+/* صورة الكارد */
+.event-img {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* توزيع محتوى الكارد */
+.event-card .card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
+/* 1. تغيير لون خلفية الناف بار بالكامل */
+.custom-navbar {
+    background-color:#540863 !important; /* اختر اللون الذي تفضله هنا */
+    
+}
+
+/* 2. تنسيق اسم العلامة التجارية (Floria) */
+.navbar-brand {
+    color:#EEE6CA !important;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* 3. تنسيق الروابط عند الوقوف عليها (Hover) */
+.navbar-brand:hover {
+    color:#92487A !important; /* يتغير اللون عند تمرير الماوس */
+    transition: 0.3s; /* حركة ناعمة للتغيير */
+}
+
+/* 4. تنسيق الروابط عند الضغط عليها (Active/Click) */
+.navbar-brand:active {
+    transform: scale(0.95); /* تأثير ضغطة بسيطة */
+    color: #EEE6CA !important;
+}
+/* 1. تغيير اللون الافتراضي للروابط */
+.custom-navbar .nav-link {
+    color: #EEE6CA !important; 
+    transition: all 0.3s ease; /* لجعل الحركة ناعمة */
+    position: relative; /* ضروري لضبط مكان الخط السفلي */
+}
+
+/* 2. تأثير الهوڤر (عند مرور الماوس) والضغط */
+.custom-navbar .nav-link:hover, 
+.custom-navbar .nav-link:focus {
+    color: #E49BA6 !important; /* يتغير اللون للأصفر مثلاً عند الهوفر */
+    text-decoration: underline; /* يضيف خط تحت الكلمة */
+    text-underline-offset: 5px; /* يتحكم ببعد الخط عن الكلمة */
+}
+/* التحكم في حجم حاوية الكاروسيل بالكامل */
+#heroCarousel {
+    max-width: 100%; /* عرض كامل الشاشة */
+    margin: 0 auto;  /* لتوسيطه إذا صغرت العرض */
+}
+
+/* توحيد مقاس الصور داخل الكاروسيل */
+.hero-img {
+    width: 100%;       /* جعل العرض يملأ الحاوية */
+    height: 500px;     /* يمكنك تغيير هذا الرقم (مثلاً 400px أو 600px) حسب رغبتك */
+    object-fit: cover; /* أهم خاصية: تقص الصورة لتملأ المساحة بدون تمطيط أو تشويه */
+    object-position: center; /* تضمن أن وسط الصورة هو الذي يظهر دائماً */
+}
+
+/* تحسين المظهر على الشاشات الصغيرة (الجوال) */
+@media (max-width: 768px) {
+    .hero-img {
+        height: 300px; /* تقليل الارتفاع ليناسب شاشة الجوال */
+    }
+}
+/* تخصيص زر Contact Us */
+.hero-section .btn-primary {
+    background-color: #E5BEB5 !important; /* اختر اللون الذي يناسبك للخلفية */
+    border-color: #540863 !important;     /* تغيير لون حدود الزر */
+    color: #540863 !important;            /* تغيير لون نص الكلمة داخل الزر */
+    padding: 10px 10px;                   /* التحكم في حجم الزر */
+    font-weight: bold;                    /* جعل الخط عريضاً */
+    transition: 0.3s;                     /* نعومة عند التغيير */
+}
+
+/* تأثير عند مرور الماوس على الزر */
+.hero-section .btn-primary:hover {
+    background-color: #540863!important; /* لون مختلف عند الهوفر */
+    color: #E5BEB5 !important;
+}
+/* تغيير لون العنوان الرئيسي */
+.hero-section h1 {
+    color: #92487A; /* ضع اللون الذي تفضله */
+}
+
+/* تغيير لون النص الوصفي (The Best Event Organizers) */
+.hero-section p {
+  
+    color: #896C6C;
+}
+ 
+/*styles for parties pages*/
+.partyTitle{
+   color: #540863;
+    
+    font-weight: bold; 
+}
+.parytdesc{
+     color:#9d608a;
+    font-family: 'Times New Roman', Times, serif;
+     font-family: cursive;
+}
+.about-h2{
+     color: #540863;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold; 
+}
+.partyDescription{
+    color:#9d608a;
+    
+     font-family: cursive;
+}
+.book-title{
+ color: #540863;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    margin-top: 150px;
+    text-align: center;
+}
+/*style of the form of booking*/
+/* تغيير الخط لكامل الصفحة أو الفورم */
+
+
+/* تنسيق عنوان "Book Your Event" */
+#book-h3 {
+    font-weight: bold;
+    color:  #540863; /* لون غامق احترافي */
+    margin-bottom: 30px !important;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.card {
+    border: none !important;
+    border-radius: 12px !important;
+    background-color:#EEE6CA;
+}
+
+/* لون العناوين الجانبية (Full Name, Phone, etc) */
+.form-label {
+    color: #92487A;
+    font-weight: 500;
+    font-family: cursive;
+}
